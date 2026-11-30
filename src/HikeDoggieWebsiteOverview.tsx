@@ -18,13 +18,23 @@ const sections = [
   },
   {
     number: '04',
-    title: 'Tools behind the site',
-    body: 'A custom administrative connection for managing franchise calendars and territories, built to support the way Hike Doggie actually operates.',
+    title: 'Tools for the whole team',
+    body: 'A custom backend for corporate to manage territories and calendar connections, with access and training for the people who will use it.',
   },
   {
     number: '05',
+    title: 'The franchisee side, when you’re ready',
+    body: 'The next phase of the franchisee-facing website and backend is included in this price. We can build it out when Hike Doggie is ready to put those tools in each owner’s hands.',
+  },
+  {
+    number: '06',
     title: 'Content and discoverability',
     body: 'Design direction, page-level copywriting and editing, responsive development, plus SEO foundations such as page titles, descriptions, canonical URLs, social previews, and structured data.',
+  },
+  {
+    number: '07',
+    title: 'Rollout and support',
+    body: 'Help getting corporate and franchisees into their tools, walking everyone through how they work, and supporting the team as the new site and backend roll out.',
   },
 ]
 
@@ -58,6 +68,13 @@ export function HikeDoggieWebsiteOverview() {
           </div>
         </section>
 
+        <section className="grid gap-7 border-b border-[#192c27]/20 py-12 md:grid-cols-[0.45fr_1fr] md:gap-20 md:py-16">
+          <p className="text-xs uppercase tracking-[0.2em] text-[#497a67]">A note from Sean</p>
+          <p className="max-w-[760px] font-serif text-2xl leading-[1.45] text-[#30483b] sm:text-3xl">
+            I jumped into this rebuild before we sat down and talked about price. That’s on me. I could see where the old site was holding Hike Doggie back, and I wanted to get you onto something stronger. So I want to show you what we’ve built, what I’m including next, and how I’m thinking about the investment.
+          </p>
+        </section>
+
         <section className="grid gap-7 border-b border-[#192c27]/20 py-12 sm:grid-cols-3">
           <div><p className="text-xs uppercase tracking-[0.16em] text-[#61746a]">Core visitor pages & flows</p><p className="mt-2 font-serif text-5xl">13</p></div>
           <div><p className="text-xs uppercase tracking-[0.16em] text-[#61746a]">Local franchise pages</p><p className="mt-2 font-serif text-5xl">10</p></div>
@@ -67,7 +84,7 @@ export function HikeDoggieWebsiteOverview() {
         <section className="py-16 md:py-20">
           <div className="mb-10 flex flex-col justify-between gap-5 sm:flex-row sm:items-end">
             <div><p className="mb-3 text-xs uppercase tracking-[0.2em] text-[#497a67]">What the rebuild includes</p><h2 className="font-serif text-5xl leading-none sm:text-6xl">More than a new look.</h2></div>
-            <p className="max-w-64 text-sm leading-6 text-[#5a6b60]">A useful foundation for corporate, franchisees, and new customers.</p>
+            <p className="max-w-64 text-sm leading-6 text-[#5a6b60]">What’s live today, and the franchisee tools still to come.</p>
           </div>
           <div className="grid gap-px overflow-hidden border border-[#192c27]/15 bg-[#192c27]/15 md:grid-cols-2">
             {sections.map((item) => (
@@ -79,20 +96,20 @@ export function HikeDoggieWebsiteOverview() {
             ))}
             <article className="flex flex-col justify-between bg-[#dce8d7] p-7 sm:p-9">
               <span className="text-xs tracking-[0.15em] text-[#497a67]">THE RESULT</span>
-              <p className="mt-12 font-serif text-3xl leading-tight">One coherent experience, from the first visit to the local booking.</p>
+              <p className="mt-12 font-serif text-3xl leading-tight">One connected experience for customers, corporate, and every local team.</p>
             </article>
           </div>
         </section>
 
         <section className="grid gap-8 border-t border-[#192c27]/20 py-14 md:grid-cols-[1fr_1fr] md:gap-20 md:py-20">
           <div>
-            <p className="mb-3 text-xs uppercase tracking-[0.2em] text-[#497a67]">Project investment</p>
+            <p className="mb-3 text-xs uppercase tracking-[0.2em] text-[#497a67]">How I’m looking at the price</p>
             <p className="font-serif text-[clamp(4.5rem,10vw,8rem)] leading-none tracking-[-0.05em]">$10,000</p>
-            <p className="mt-5 max-w-[390px] text-sm leading-6 text-[#526158]">A fixed price for the website rebuild and the scope described above.</p>
+            <p className="mt-5 max-w-[390px] text-sm leading-6 text-[#526158]">One fixed price for the website, the future franchisee side, backend training, and rollout support described above.</p>
           </div>
           <div className="flex flex-col justify-center gap-5 text-[15px] leading-7 text-[#43554c]">
-            <p>For perspective, Hike Doggie’s last paid website build was $3,800 in 2021. That covered a smaller responsive WordPress site, development, and light story and copy work. This rebuild reaches further across local pages, scheduling, administration, and SEO.</p>
-            <p>We moved on the site before sitting down together to agree on a number. We wanted to get Hike Doggie onto a stronger foundation quickly, and we also want to be direct about the investment. If the timing presents a challenge, please tell us so we can talk it through.</p>
+            <p>The last Hike Doggie website we did together was $3,800 in 2021, nearly six years ago. That was a much smaller responsive WordPress build. This one goes much further: more pages for customers and local teams, custom scheduling and administration, copy and SEO work, plus the franchisee side when you’re ready for it.</p>
+            <p>I believe $10,000 is a fair Hike Doggie price for all of that, with a lot more being built for the difference. At the same time, I know I should have talked with you about the number sooner. What matters most to me is that this helps Hike Doggie succeed. If the timing is difficult, please tell me and we’ll talk it through.</p>
           </div>
         </section>
 
