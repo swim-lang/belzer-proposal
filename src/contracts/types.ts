@@ -44,6 +44,9 @@ export type ContractData = {
   optionalSupport: string[]
   subjectiveReviewTerms?: string
   contractOverrides?: {
+    paymentTerms?: string
+    deliveryTerms?: string
+    backgroundIp?: string
     changeOrders?: string
     reviewWindow?: string
     revisionDefinition?: string

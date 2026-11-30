@@ -740,8 +740,7 @@ export function ContractPage({ contract }: ContractPageProps) {
               ))}
             </ul>
             <p>
-              <strong>3.3 Payment Terms.</strong> The Client agrees to pay each invoice within 5 calendar days of
-              receipt.
+              <strong>3.3 Payment Terms.</strong> {contract.contractOverrides?.paymentTerms ?? 'The Client agrees to pay each invoice within 5 calendar days of receipt.'}
             </p>
             <p>
               <strong>3.4 Late Fees.</strong> Late payments accrue interest at 2.0% per month or the maximum rate
@@ -803,8 +802,7 @@ export function ContractPage({ contract }: ContractPageProps) {
                 'branding and creative services involve professional judgment and subjective preferences. Payment is for professional time, process, and deliverables produced. Subjective dissatisfaction does not create a refund right and does not constitute breach, provided the Agency delivers the listed deliverables and offers the included revision process.'}
             </p>
             <p>
-              <strong>6.5 Delivery vs Presentation.</strong> The Agency may withhold delivery of final export files and
-              handoff packages until all invoices due are paid in full.
+              <strong>6.5 Delivery vs Presentation.</strong> {contract.contractOverrides?.deliveryTerms ?? 'The Agency may withhold delivery of final export files and handoff packages until all invoices due are paid in full.'}
             </p>
             <p>
               <strong>6.6 Deemed Acceptance and Project Continuity.</strong>{' '}
@@ -852,10 +850,7 @@ export function ContractPage({ contract }: ContractPageProps) {
                 'Working Files are not transferred unless explicitly included in Section 18 or purchased via a written change order.'}
             </p>
             <p>
-              <strong>8.4 Background IP.</strong> The Agency may use pre-existing tools, templates, methods, fonts
-              properly licensed, code, or frameworks not created specifically for the Client (&quot;Background IP&quot;).
-              The Agency retains ownership of Background IP. Upon full payment, the Agency grants the Client a
-              non-exclusive, worldwide license to use any Background IP solely as incorporated into the Deliverables.
+              <strong>8.4 Background IP.</strong> {contract.contractOverrides?.backgroundIp ?? "The Agency may use pre-existing tools, templates, methods, fonts properly licensed, code, or frameworks not created specifically for the Client (\"Background IP\"). The Agency retains ownership of Background IP. Upon full payment, the Agency grants the Client a non-exclusive, worldwide license to use any Background IP solely as incorporated into the Deliverables."}
             </p>
             <p>
               <strong>8.5 Portfolio Rights.</strong>{' '}

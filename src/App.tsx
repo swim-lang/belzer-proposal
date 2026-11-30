@@ -1,3 +1,5 @@
+import { pilatesLoftContract } from './contracts/pilatesLoftContract'
+import { novellaContract } from './contracts/novellaContract'
 import { CharlesWardProposal } from './CharlesWardProposal'
 import { corriganUsseryContract } from './contracts/corriganUsseryContract'
 import { CorriganUsseryProposal } from './CorriganUsseryProposal'
@@ -119,6 +121,10 @@ export default function App() {
     }
 
     switch (proposalEntry.id) {
+      case 'pilates-loft-contract':
+        return withProposalGate(<ContractPage contract={pilatesLoftContract} />)
+      case 'novella-contract':
+        return withProposalGate(<ContractPage contract={novellaContract} />)
       case 'pilates-loft':
         return withProposalGate(<CharlesWardProposal proposal="pilates-loft" />)
       case 'novella':

@@ -1,5 +1,31 @@
 [
   {
+    "id": "pilates-loft-contract",
+    "name": "The Pilates Loft Agreement",
+    "tagline": "Three-installment service agreement",
+    "status": "Draft",
+    "href": "/proposal/pilates-loft/contract",
+    "paths": [
+      "/proposal/pilates-loft/contract"
+    ],
+    "sourceFile": "src/contracts/pilatesLoftContract.ts",
+    "kind": "contract",
+    "showInDashboard": false
+  },
+  {
+    "id": "novella-contract",
+    "name": "Novella Real Estate Agreement",
+    "tagline": "Three-installment service agreement",
+    "status": "Draft",
+    "href": "/proposal/novella/contract",
+    "paths": [
+      "/proposal/novella/contract"
+    ],
+    "sourceFile": "src/contracts/novellaContract.ts",
+    "kind": "contract",
+    "showInDashboard": false
+  },
+  {
     "id": "pilates-loft",
     "name": "The Pilates Loft",
     "tagline": "Three-page website · $2,900 · November 2026",
