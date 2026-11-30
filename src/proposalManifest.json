@@ -603,6 +603,19 @@
     "showInDashboard": true
   },
   {
+    "id": "hike-doggie-website-overview",
+    "name": "Hike Doggie Website Overview",
+    "tagline": "2026 website scope and investment",
+    "status": "Active",
+    "href": "/proposal/hike-doggie-website-overview",
+    "paths": [
+      "/proposal/hike-doggie-website-overview"
+    ],
+    "sourceFile": "src/HikeDoggieWebsiteOverview.tsx",
+    "kind": "proposal",
+    "showInDashboard": false
+  },
+  {
     "id": "hike-doggie-board",
     "name": "Hike Doggie Board Overview",
     "tagline": "SOP Training App board one-pager \u00b7 July 2026",

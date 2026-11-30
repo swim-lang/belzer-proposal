@@ -17,6 +17,7 @@ import { HikeDoggieBoardOverview } from './HikeDoggieBoardOverview'
 import { HikeDoggieFoundationProposal } from './HikeDoggieFoundationProposal'
 import { HikeDoggiePlatformProposal } from './HikeDoggiePlatformProposal'
 import { HikeDoggieProposal } from './HikeDoggieProposal'
+import { HikeDoggieWebsiteOverview } from './HikeDoggieWebsiteOverview'
 import { HumanaAIProposal } from './HAAIProposal'
 import { HomemadeProposal } from './HomemadeProposal'
 import { HumanaAIProposal2 } from './HumanaAIProposal2'
@@ -165,6 +166,8 @@ export default function App() {
         return withProposalGate(<ContractPage contract={hikeDoggieContract} />)
       case 'hike-doggie':
         return withProposalGate(<HikeDoggieProposal />)
+      case 'hike-doggie-website-overview':
+        return withProposalGate(<HikeDoggieWebsiteOverview />)
       case 'lex-politica':
         return withProposalGate(<LexPoliticaProposal />)
       case 'molly-contract':
