@@ -28,13 +28,13 @@ export const novellaContract: ContractData = {
     },
     {
       "amount": "$1,166.67",
-      "label": "Second installment at day 45",
-      "body": "Due 45 calendar days after the deposit payment is received."
+      "label": "Second installment at day 30",
+      "body": "Due 30 calendar days after the deposit payment is received."
     },
     {
       "amount": "$1,166.66",
-      "label": "Final installment at day 90",
-      "body": "Due 90 calendar days after the deposit payment is received. The final cent adjustment keeps the total exact."
+      "label": "Final installment at day 60",
+      "body": "Due 60 calendar days after the deposit payment is received. The final cent adjustment keeps the total exact."
     }
   ],
   "revisionRounds": [
@@ -85,7 +85,7 @@ export const novellaContract: ContractData = {
   "additionalTerms": [
     {
       "title": "Proposal and payment accommodation",
-      "body": "The scope and $3,500 total match the approved Novella Real Estate proposal at https://anchovies.pro/proposal/novella. The payment accommodation is one-third before kickoff, one-third 45 days after receipt of the deposit, and the final balance 90 days after receipt of the deposit. This is a separate engagement from the other Charles Ward project."
+      "body": "The scope and $3,500 total match the approved Novella Real Estate proposal at https://anchovies.pro/proposal/novella. The payment accommodation is one-third before kickoff, one-third 30 days after receipt of the deposit, and the final balance 60 days after receipt of the deposit. This is a separate engagement from the other Charles Ward project."
     },
     {
       "title": "Timing and approvals",
