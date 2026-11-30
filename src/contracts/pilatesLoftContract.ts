@@ -2,7 +2,7 @@ import type { ContractData } from './types'
 
 export const pilatesLoftContract: ContractData = {
   "slug": "pilates-loft",
-  "draftOnly": true,
+  "agencySignedDate": "November 30, 2026",
   "title": "Website Agreement",
   "preparedDate": "November 30, 2026",
   "effectiveDate": "[date both parties sign]",
@@ -28,13 +28,13 @@ export const pilatesLoftContract: ContractData = {
     },
     {
       "amount": "$966.67",
-      "label": "Second installment",
-      "body": "Due date pending confirmation of the installment schedule."
+      "label": "Second installment at day 45",
+      "body": "Due 45 calendar days after the deposit payment is received."
     },
     {
       "amount": "$966.66",
-      "label": "Final installment",
-      "body": "Due date pending confirmation of the installment schedule. The final cent adjustment keeps the total exact."
+      "label": "Final installment at day 90",
+      "body": "Due 90 calendar days after the deposit payment is received. The final cent adjustment keeps the total exact."
     }
   ],
   "revisionRounds": [
@@ -88,7 +88,7 @@ export const pilatesLoftContract: ContractData = {
   "additionalTerms": [
     {
       "title": "Proposal and payment accommodation",
-      "body": "The scope and $2,900 total match the approved The Pilates Loft proposal at https://anchovies.pro/proposal/pilates-loft. Only the payment schedule changes to three installments. This is a separate engagement from the other Charles Ward project."
+      "body": "The scope and $2,900 total match the approved The Pilates Loft proposal at https://anchovies.pro/proposal/pilates-loft. The payment accommodation is one-third before kickoff, one-third 45 days after receipt of the deposit, and the final balance 90 days after receipt of the deposit. This is a separate engagement from the other Charles Ward project."
     },
     {
       "title": "Timing and approvals",

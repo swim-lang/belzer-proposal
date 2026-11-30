@@ -3,7 +3,7 @@
     "id": "pilates-loft-contract",
     "name": "The Pilates Loft Agreement",
     "tagline": "Three-installment service agreement",
-    "status": "Draft",
+    "status": "Active",
     "href": "/proposal/pilates-loft/contract",
     "paths": [
       "/proposal/pilates-loft/contract"
@@ -16,7 +16,7 @@
     "id": "novella-contract",
     "name": "Novella Real Estate Agreement",
     "tagline": "Three-installment service agreement",
-    "status": "Draft",
+    "status": "Active",
     "href": "/proposal/novella/contract",
     "paths": [
       "/proposal/novella/contract"
