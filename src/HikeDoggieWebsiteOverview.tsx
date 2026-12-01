@@ -49,13 +49,13 @@ const audit = [
   },
   {
     area: 'Calendly scheduling',
-    status: 'Live for website bookings',
+    status: 'Bookings live',
     detail: 'Separate location calendar connections supply availability inside the site. Confirmed bookings made through the website are attached to the lead record.',
     check: 'Older or direct-Calendly bookings, cancellations, and reschedules are not synced yet; the existing connections do not currently permit appointment-history access.',
   },
   {
     area: 'Team workspace',
-    status: 'Live, rolling out',
+    status: 'Rolling out',
     detail: 'Corporate can manage territories and connections. Owners can work from location-scoped lead records with follow-up status, notes, dates, appointment indicators, and CSV export.',
     check: 'Lead saving, mobile layout, filters, and location permissions were tested.',
   },
@@ -146,15 +146,15 @@ export function HikeDoggieWebsiteOverview() {
               The rebuild connects the public site to territory data, individual calendars, a team workspace, and measurement. Here is what each part does and where the rollout stands as of December 1.
             </p>
           </div>
-          <div className="bg-[#20382e] px-6 py-3 text-[#f5f2e9] sm:px-9">
-            <div className="hidden grid-cols-[190px_minmax(0,1fr)_250px] gap-8 text-xs uppercase tracking-[0.16em] text-[#b9ccb9] md:grid">
+          <div className="bg-[#20382e] px-6 pb-4 pt-8 text-[#f5f2e9] sm:px-9 sm:pt-9">
+            <div className="hidden grid-cols-[190px_minmax(0,1fr)_250px] gap-8 pb-4 text-xs uppercase tracking-[0.16em] text-[#b9ccb9] md:grid">
               <span>System</span><span>What was built</span><span>Delivery check</span>
             </div>
             {audit.map((item) => (
               <article key={item.area} className="grid gap-5 border-t border-[#e7eee5]/25 py-7 first:border-t-0 md:grid-cols-[190px_minmax(0,1fr)_250px] md:gap-8 md:py-8">
                 <div>
                   <p className="font-serif text-2xl leading-tight">{item.area}</p>
-                  <span className="mt-3 inline-block rounded-full border border-[#b9ccb9]/45 px-3 py-1 text-[11px] uppercase tracking-[0.13em] text-[#cfe3ce]">{item.status}</span>
+                  <span className="mt-3 inline-flex w-fit items-center whitespace-nowrap rounded-full border border-[#b9ccb9]/45 px-3 py-1 text-[11px] uppercase tracking-[0.08em] text-[#cfe3ce]">{item.status}</span>
                 </div>
                 <p className="text-[15px] leading-7 text-[#edf2e9]">{item.detail}</p>
                 <p className="border-l border-[#b9ccb9]/40 pl-4 text-sm leading-6 text-[#c5d4c4]">{item.check}</p>
