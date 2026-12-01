@@ -104,12 +104,12 @@ export function HikeDoggieWebsiteOverview() {
         <section className="grid gap-8 border-t border-[#192c27]/20 py-14 md:grid-cols-[1fr_1fr] md:gap-20 md:py-20">
           <div>
             <p className="mb-3 text-xs uppercase tracking-[0.2em] text-[#497a67]">How I’m looking at the price</p>
-            <p className="font-serif text-[clamp(4.5rem,10vw,8rem)] leading-none tracking-[-0.05em]">$10,000</p>
+            <p className="font-serif text-[clamp(4.5rem,10vw,8rem)] leading-none tracking-[-0.05em]">$9,500</p>
             <p className="mt-5 max-w-[390px] text-sm leading-6 text-[#526158]">One fixed price for the website, the future franchisee side, backend training, and rollout support described above.</p>
           </div>
           <div className="flex flex-col justify-center gap-5 text-[15px] leading-7 text-[#43554c]">
             <p>The last Hike Doggie website we did together was $3,800 in 2021, nearly six years ago. That was a much smaller responsive WordPress build. This one goes much further: more pages for customers and local teams, custom scheduling and administration, copy and SEO work, plus the franchisee side when you’re ready for it.</p>
-            <p>I believe $10,000 is a fair Hike Doggie price for all of that, with a lot more being built for the difference. At the same time, I know I should have talked with you about the number sooner. What matters most to me is that this helps Hike Doggie succeed. If the timing is difficult, please tell me and we’ll talk it through.</p>
+            <p>I believe $9,500 is a fair Hike Doggie price for all of that, with a lot more being built for the difference. At the same time, I know I should have talked with you about the number sooner. What matters most to me is that this helps Hike Doggie succeed. If the timing is difficult, please tell me and we’ll talk it through.</p>
           </div>
         </section>
 
